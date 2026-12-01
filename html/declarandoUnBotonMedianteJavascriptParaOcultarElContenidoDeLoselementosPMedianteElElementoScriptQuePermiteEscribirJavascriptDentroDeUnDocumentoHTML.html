@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<h1>Desarrollo web</h1>
+
+<h2>¿Qué es HTML?</h2>
+<p id="parraf1">HTML (HyperText Markup Language) es un lenguaje de marcado declarativo cuyo fundamento consiste en representar la estructura y el significado semántico de un documento mediante elementos, atributos y relaciones jerárquicas. El navegador interpreta estos elementos y construye una representación del documento en memoria denominada DOM (Document Object Model). Cada documento HTML establece la organización, la naturaleza y las relaciones del contenido de cada una de las páginas de un sitio web.</p>
+
+<h2>¿Qué es CSS?</h2>
+<p id="parraf2">CSS (Cascading Style Sheets) es un lenguaje declarativo utilizado para definir la presentación de los documentos HTML. Su funcionamiento consiste en seleccionar elementos del documento y asignarles propiedades con sus respectivos valores. Estas propiedades determinan características como las dimensiones, los colores, la tipografía, el posicionamiento y la distribución de los elementos. Cuando varias declaraciones intentan modificar una misma propiedad de un elemento, CSS aplica un mecanismo denominado cascada, que establece cuál de ellas debe prevalecer.</p>
+
+<h2>¿Qué es JavaScript?</h2>
+<p id="parraf3">JavaScript es un lenguaje de programación que permite incorporar comportamiento dinámico e interactividad a los documentos HTML. En el navegador, JavaScript puede acceder a los elementos del documento, consultar y modificar su contenido, alterar sus atributos y estilos, crear nuevos elementos o eliminar los existentes. También permite detectar las acciones realizadas por el usuario, como presionar un botón, introducir texto o seleccionar una opción, y ejecutar instrucciones en respuesta a dichas acciones. Asimismo, permite enviar y recibir datos de un servidor y actualizar el contenido del documento sin necesidad de recargar completamente la página. De esta manera, JavaScript permite modificar el estado y el comportamiento de una página web.</p>
+
+<script>
+var parrafo1html=document.getElementById("parraf1")
+var parrafo2css=document.getElementById("parraf2")
+var parrafo3Javascript=document.getElementById("parraf3")
+
+var botonParaOcultarParrafos=document.createElement("button")
+botonParaOcultarParrafos.setAttribute("type","button")
+botonParaOcultarParrafos.textContent="Ocultar contenido"
+
+for(var parrafo of document.querySelectorAll("p")){
+    var botonClonado=botonParaOcultarParrafos.cloneNode(true)
+    botonClonado.id="boton_"+parrafo.id
+    botonClonado.setAttribute("onclick",`
+        if(document.getElementById("${parrafo.id}").style.display!=="none"){
+            document.getElementById("${parrafo.id}").style.display="none"
+            document.getElementById("${botonClonado.id}").textContent="Mostrar contenido"
+        }else{
+            document.getElementById("${parrafo.id}").style.display="block"
+            document.getElementById("${botonClonado.id}").textContent="Ocultar contenido"
+        }
+    `)
+parrafo.after(botonClonado)
+}
+</script>
+
+</body>
+</html>
