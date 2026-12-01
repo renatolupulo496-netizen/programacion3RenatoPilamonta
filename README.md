@@ -1,1 +1,2 @@
-# programacion3RenatoPilamonta
+este repositorio contiene los snippeds que fueron saliendo a partir de los conceptos del lenguage javascript de la materia 'desarrollo web' impartida por el profesor Francisco Higuera en la universidad UTE
+se crearán tres carpetas cada una conteniendo archivos terminados en cada una de las tres extenciones de los tres lenguages que se deben convinar para realizar sitios web.
