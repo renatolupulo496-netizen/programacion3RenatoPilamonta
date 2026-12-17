@@ -1,8 +1,8 @@
 {
   "name": "proyecto-ejm1-con-typescript-por-defoult",
   "version": "0.0.1",
-  "description": "",
-  "author": "",
+  "description": "proyecto de ejemplo",
+  "author": "Renatito",
   "private": true,
   "license": "UNLICENSED",
   "scripts": {

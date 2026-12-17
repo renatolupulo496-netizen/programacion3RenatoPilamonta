@@ -51,3 +51,11 @@ code --new-window C:\reposclonados\programacion3RenatoPilamonta\proyecto1Framewo
 
 //iniciar la consola interactiva repl
 npm run start -- --watch --entryFile repl
+
+// abrir el package.json
+code --new-window C:\reposclonados\programacion3RenatoPilamonta\proyecto1FrameworkNestjs\proyecto-ejm1-con-typescript-por-defoult\package.json
+se ha modificado la key "description", la key "author",
+
+git add .
+git commit -m "se ha modificado la key "description", la key "author""
+git push origin frameworkBackendNestjs
