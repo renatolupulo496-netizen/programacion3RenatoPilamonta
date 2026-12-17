@@ -34,7 +34,10 @@ modificado:  await app.listen(process.env.PORT ?? 100);
 
 // imprimir las propiedades del objeto app
 Object.keys(app)
+
+// abrir main.ts
 Code --new-window C:\reposclonados\programacion3RenatoPilamonta\proyecto1FrameworkNestjs\proyecto-ejm1-con-typescript-por-defoult\src\main.ts
+
 
 // iniciar el servidor de nest par poder axeder al objeto app en runtime.
 cd C:\reposclonados\programacion3RenatoPilamonta\proyecto1FrameworkNestjs\proyecto-ejm1-con-typescript-por-defoult
@@ -58,4 +61,16 @@ se ha modificado la key "description", la key "author",
 
 git add .
 git commit -m "se ha modificado la key "description", la key "author""
+git push origin frameworkBackendNestjs
+
+// establecer la ruta absoluta para contenido multimedia como videos audios imágenes:
+cd C:\reposclonados\programacion3RenatoPilamonta\proyecto1FrameworkNestjs\proyecto-ejm1-con-typescript-por-defoult\src
+md multimedia
+cd multimedia
+Code --new-window C:\reposclonados\programacion3RenatoPilamonta\proyecto1FrameworkNestjs\proyecto-ejm1-con-typescript-por-defoult\src\main.ts
+// agregamos en main.ts antes de la  llave de cierre que finaliza el bloque de código ejecutable de la función boostrap.
+app.useStaticAssets("C:/reposclonados/programacion3RenatoPilamonta/proyecto1FrameworkNestjs/proyecto-ejm1-con-typescript-por-defoult/src/multimedia");
+
+git add .
+git commit -m "establecer la ruta absoluta para contenido multimedia como videos audios imágenes"
 git push origin frameworkBackendNestjs
