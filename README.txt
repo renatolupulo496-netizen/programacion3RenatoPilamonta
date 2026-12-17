@@ -1,4 +1,6 @@
 CLASE NESTJS 16 diciembre 2026
+// acceder a la app desde browser:
+http://localhost:100/navvar-principal
 abrir una seción de powershell y escribir:
 $host.UI.RawUI.WindowTitle = "nestjsEnRuntyme"
 
@@ -74,3 +76,18 @@ app.useStaticAssets("C:/reposclonados/programacion3RenatoPilamonta/proyecto1Fram
 git add .
 git commit -m "establecer la ruta absoluta para contenido multimedia como videos audios imágenes"
 git push origin frameworkBackendNestjs
+
+// crear un dir para contener documentos html de la webapp. A la altura de package.json:
+md htmlWebapp
+ni navVarPrincipalWebApp.html
+code --new-window C:\reposclonados\programacion3RenatoPilamonta\proyecto1FrameworkNestjs\proyecto-ejm1-con-typescript-por-defoult\htmlWebapp\navVarPrincipalWebApp.html
+
+
+
+// agregar un controlador al proyecto con la cli de nest
+nest g co usuarios --no-spec --flat
+code --new-window C:\reposclonados\programacion3RenatoPilamonta\proyecto1FrameworkNestjs\proyecto-ejm1-con-typescript-por-defoult\src\usuarios.controller.ts
+
+// agregar un controlador al proyecto con la cli de nest
+Push-Location "C:\reposclonados\programacion3RenatoPilamonta\proyecto1FrameworkNestjs\proyecto-ejm1-con-typescript-por-defoult"; try { nest g co navvarPrincipal --no-spec --flat } finally { Pop-Location }
+code --new-window C:\reposclonados\programacion3RenatoPilamonta\proyecto1FrameworkNestjs\proyecto-ejm1-con-typescript-por-defoult\src\navvar-principal.controller.ts
